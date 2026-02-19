@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Project Manager Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📊 Project Manager Dashboard</h1>
+  </header>
+
+  <div class="container">
+    <!-- Task Manager -->
+    <div class="card">
+      <h2>Tasks</h2>
+      <input id="taskInput" type="text" placeholder="Enter new task">
+      <button onclick="addTask()">Add Task</button>
+      <ul id="taskList"></ul>
+    </div>
+
+    <!-- Charts -->
+    <div class="card">
+      <h2>Charts</h2>
+      <canvas id="taskChart"></canvas>
+    </div>
+
+    <!-- Analytics -->
+    <div class="card">
+      <h2>Analytics</h2>
+      <p id="analytics"></p>
+    </div>
+
+    <!-- Storage -->
+    <div class="card">
+      <h2>Storage</h2>
+      <button onclick="clearStorage()">Clear All Data</button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
